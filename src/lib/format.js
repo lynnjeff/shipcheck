@@ -16,7 +16,7 @@ export function mdEscape(text) {
 /** Wrap a path in inline code for Markdown. */
 export function mdCode(text) {
   const s = String(text);
-  return s.includes('`') ? `` ${s} `` : `\`${s}\``;
+  return s.includes('`') ? '`` ' + s + ' ``' : '`' + s + '`';
 }
 
 /** Join a list of paths as inline code, capped at `max`. */
