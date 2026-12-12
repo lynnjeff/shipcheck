@@ -1,0 +1,40 @@
+{
+  "name": "shipcheck",
+  "version": "0.1.0",
+  "description": "Plain-English commit risk map, vibe-coder pre-flight check, and AI agent PR scorecard — zero dependencies.",
+  "type": "module",
+  "bin": {
+    "shipcheck": "./bin/shipcheck.js"
+  },
+  "files": [
+    "bin",
+    "src",
+    "scripts",
+    "README.md",
+    "CONTEXT.md",
+    "AGENTS.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test",
+    "context": "node scripts/refresh-context.js",
+    "shipcheck": "node bin/shipcheck.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "MIT",
+  "keywords": [
+    "ai",
+    "vibe-coding",
+    "git",
+    "changelog",
+    "risk",
+    "preflight",
+    "cli"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lynnjeff/shipcheck.git"
+  }
+}
